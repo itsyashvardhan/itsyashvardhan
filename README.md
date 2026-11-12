@@ -1,31 +1,32 @@
-# Yashvardhan Singh
+# यशवर्धन [ jəʃ · ʋər · d̪ʱən ]
+[![cal.com](https://img.shields.io/badge/cal.com-yashvardhans-0A66C2?style=flat-square)](https://cal.com/yashvardhans/coffee)
 
-Data and ML engineer who builds products and measures what changed. Edge-AI research (ICCCNet 2026). Based in New Delhi, open to full-time roles.
+Data & ML engineer. I turn ambiguous problems into data and AI systems, then measure what changed.
 
-## Research
+## Research [vllmarchitect](https://vllmarchitect.yashvardhan.dev)
+**Vision Encoder Optimization for Edge Visual LLMs** - ICCCNet 2026, Springer LNNS (in press).
+- Benchmarked 8 architectures across 4 hardware platforms; TTFT ranging from 1.6ms to 98.0ms on identical hardware
+- Identified vision encoders as the 70-85% latency bottleneck in edge VLLM deployments
+- Introduced the Cache Cliff phenomenon and Sensory Bottleneck Hypothesis
 
-**Vision Encoder Optimization for Edge Visual LLMs: Architectural Principles for Hardware Selection**
-ICCCNet 2026, Springer LNNS (in press)
-
-- Benchmarked 8 architectures across 4 edge platforms; time-to-first-token ranged from 1.6 ms to 98.0 ms on identical hardware
-- Found that vision encoders account for 70 to 85% of edge VLLM inference latency
-- Introduced the Cache Cliff phenomenon and the Sensory Bottleneck Hypothesis
+<!-- Crafting recipe projects, one less AI slop and lazy human at a time :) -->
 
 ## Building
 
-- **OpenTex**: local-first browser LaTeX editor with in-browser compilation and venue templates (IEEE, ACM, Springer LNCS, arXiv). [opentex.yashvardhan.dev](https://opentex.yashvardhan.dev)
-- **Diagflo**: turns plain-language ideas into 20+ diagram formats for product and engineering teams; about 50 weekly users. [diagflo.yashvardhan.dev](https://diagflo.yashvardhan.dev)
-- **Stealth fintech venture**: credit underwriting for thin-file borrowers. Pilot in preparation.
+- **[OpenTex](https://opentex.yashvardhan.dev)** - browser-based research-writing editor with LaTeX compile preview, local-first storage and venue templates (IEEE, ACM, Springer LNCS, arXiv).
+- **[Diagflo](https://github.com/itsyashvardhan/Diagflo)** - turns plain-language ideas into 20+ diagram formats for product and engineering teams. ~50 weekly users. [Live demo](https://diagflo.yashvardhan.dev)
+- **stealth** - fintech, credit for the thin-file. Pilot in progress.
 
 ## Work
 
-- **PineBrook Technologies**: Founding Engineer Intern, Founder's Office (2026)
-- **Medikabazaar**: Technology Intern, FinTech (2025). Cut credit-note settlement from 3 days to under 10 minutes
-- **Microsoft Learn Student Ambassadors**: Technical Lead, KIIT Chapter (2023 to 2025)
+- Founder's Office, Founding Engineer Intern, PineBrook Technologies (2026)
+- Technology Intern, FinTech, Medikabazaar (2025) - credit-note settlement from 3 days to under 10 minutes
+- Tech Lead, Microsoft Learn Student Ambassadors chapter - maintained the [MLSA](https://github.com/MLSAKIIT) org
+- KIIT MUN registration and event broadcast platforms [kiitmun.org](https://kiitmun.org)
 
 ## Open source
 
-- [is-a.co](https://github.com/itsyashvardhan/is-a.co): free subdomain service, 77 stars and 120+ forks
-- [spectral-tui](https://github.com/itsyashvardhan/spectral-tui): terminal system monitor for developers who live in the CLI
+- **[is-a.co](https://github.com/itsyashvardhan/is-a.co)** - free subdomains via pull requests, 77 stars and 120+ forks
+- **[spectral-tui](https://github.com/itsyashvardhan/spectral-tui)** - terminal dashboard for developers who live in the CLI
 
-[Portfolio](https://yashvardhan.dev) · [LinkedIn](https://www.linkedin.com/in/yashvardhan04)
+### Contact me on [LinkedIn](https://www.linkedin.com/in/yashvardhan04)
